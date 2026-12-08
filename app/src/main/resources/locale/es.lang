@@ -1,0 +1,27 @@
+[object]
+fermenter=Fermentador
+still=Alambique
+
+[item]
+brewWine=Vino
+brewSake=Sake
+brewBeer=Cerveza
+brewMead=Hidromiel
+brewCider=Sidra
+brewRum=Ron
+brewTequila=Tequila
+brewVodka=Vodka
+brewWhiskey=Whisky
+
+[itemtooltip]
+fermentertip=Fermenta frutas y cereales para obtener alcohol
+stilltip=Destila alcohol a partir de ingredientes
+consumeeffecttip1=Reduce la velocidad de movimiento
+consumeeffecttip2=Reduce la probabilidad de golpe crítico
+consumeeffecttip3=Aumenta el daño cuerpo a cuerpo
+
+[itemcategory]
+alcohol=Alcohol
+
+[buff]
+alcoholbuff=Ebrio
